@@ -1,0 +1,13 @@
+
+metric                           16.2.0              16.3.0               16.3.0-nofilter
+------                           ------              ------               ---------------
+compile.Order.msPerRep           5.58 [5.276-7.723]  8.454 [6.418-11.111] 5.324 [4.865-7.114]
+compile.Order.jitMsPerRep        4.896 [4.252-7.112] 7.82 [5.723-11.684]  4.292 [3.981-5.993]
+compile.Order.jitILPerRep        4384 [4321-4440]    6374 [6332-6536]     4321 [4321-4383]
+compile.Order.jitMethodsPerRep   2.04 [1.08-2.75]    2.74 [2.2-4.53]      1.07 [1.07-1.9]
+compile.Derived.msPerRep         5.312 [4.422-7.274] 5.93 [5.877-6.309]   4.584 [3.964-5.736]
+compile.Derived.jitMsPerRep      5.324 [4.152-7.78]  6.638 [6.586-7.36]   4.307 [4.114-6.975]
+compile.Derived.jitILPerRep      3558 [3536-3626]    5193 [5182-5265]     3585 [3543-3760]
+compile.Derived.jitMethodsPerRep 2.56 [2.54-3.4]     4.57 [4.57-5.33]     3 [2.65-5.47]
+
+

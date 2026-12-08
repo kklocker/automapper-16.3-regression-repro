@@ -1,0 +1,9 @@
+<Project>
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <AmVersion Condition="'$(AmVersion)' == ''">16.3.0</AmVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageVersion Include="AutoMapper" Version="$(AmVersion)" />
+  </ItemGroup>
+</Project>

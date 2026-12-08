@@ -1,0 +1,84 @@
+
+metric                16.2.0              16.3.0
+------                ------              ------
+scale.members         10 [10-10]          10 [10-10]
+cfgBuild.ms           13 [10.33-28.53]    11.9 [8.12-16.94]
+cfgBuild.jitMethods   29 [29-29]          29 [29-29]
+cfgBuild.jitIL        2477 [2477-2477]    2512 [2512-2512]
+cfgBuild.jitMs        5.38 [5.32-7.29]    5.33 [4.14-6.68]
+coldMap.ms            10.29 [10.29-20.72] 13.31 [11.44-14.8]
+coldMap.jitMethods    7 [7-7]             7 [7-7]
+coldMap.jitIL         2987 [2987-2987]    4075 [4075-4075]
+coldMap.jitMs         6.77 [5.92-14.34]   9.37 [8.01-11.24]
+plan.planNodes        707 [707-707]       803 [803-803]
+plan.planTry          33 [33-33]          33 [33-33]
+plan.planFilters      0 [0-0]             32 [32-32]
+plan.planTextLen      23173 [23173-23173] 25093 [25093-25093]
+recompile.msPerRep    6.53 [5.2-10.4]     7.89 [7.27-8.24]
+recompile.jitMsPerRep 4.93 [3.63-8.02]    6.18 [5.8-6.54]
+recompile.jitILPerRep 2566 [2566-2566]    3654 [3654-3654]
+
+
+
+metric                16.2.0              16.3.0
+------                ------              ------
+scale.members         30 [30-30]          30 [30-30]
+cfgBuild.ms           12.11 [11.14-13.28] 13 [12.68-14.64]
+cfgBuild.jitMethods   29 [29-29]          29 [29-29]
+cfgBuild.jitIL        2477 [2477-2477]    2512 [2512-2512]
+cfgBuild.jitMs        5.59 [5.13-6.4]     6.01 [5.81-6.67]
+coldMap.ms            19.07 [17.7-19.98]  38.11 [32.47-42.69]
+coldMap.jitMethods    7 [7-7]             7 [7-7]
+coldMap.jitIL         7287 [7287-7287]    10415 [10415-10415]
+coldMap.jitMs         13.77 [12.59-13.82] 32.65 [27.22-35.62]
+plan.planNodes        1775 [1775-1775]    2051 [2051-2051]
+plan.planTry          93 [93-93]          93 [93-93]
+plan.planFilters      0 [0-0]             92 [92-92]
+plan.planTextLen      57121 [57121-57121] 62641 [62641-62641]
+recompile.msPerRep    14.33 [13.19-17.79] 19.8 [18.55-20.53]
+recompile.jitMsPerRep 12.51 [10.04-16.64] 17.47 [16.95-19.94]
+recompile.jitILPerRep 6941 [6806-7206]    10277 [10040-10466]
+
+
+
+metric                16.2.0                 16.3.0
+------                ------                 ------
+scale.members         100 [100-100]          100 [100-100]
+cfgBuild.ms           15.29 [14.82-20.2]     15.94 [10.32-19.12]
+cfgBuild.jitMethods   29 [29-29]             29 [29-29]
+cfgBuild.jitIL        2477 [2477-2477]       2512 [2512-2512]
+cfgBuild.jitMs        5.37 [4.93-6.8]        5.4 [3.2-5.76]
+coldMap.ms            59.33 [56.62-84.32]    88.94 [58.73-92.2]
+coldMap.jitMethods    7 [7-7]                614 [614-614]
+coldMap.jitIL         22859 [22859-22859]    37678 [37678-37678]
+coldMap.jitMs         50.8 [46.96-70.59]     77.5 [50.61-81.81]
+plan.planNodes        5513 [5513-5513]       6419 [6419-6419]
+plan.planTry          303 [303-303]          303 [303-303]
+plan.planFilters      0 [0-0]                302 [302-302]
+plan.planTextLen      175939 [175939-175939] 194059 [194059-194059]
+recompile.msPerRep    48.43 [45.98-58.74]    43.69 [34.51-57.99]
+recompile.jitMsPerRep 47.74 [45.84-61.26]    44.78 [36.56-69.57]
+recompile.jitILPerRep 23143 [22932-23201]    33558 [33386-34666]
+
+
+
+metric                16.2.0                 16.3.0
+------                ------                 ------
+scale.members         300 [300-300]          300 [300-300]
+cfgBuild.ms           53 [39.03-64.4]        64.64 [45.14-68.98]
+cfgBuild.jitMethods   29 [29-29]             29 [29-29]
+cfgBuild.jitIL        2477 [2477-2477]       2512 [2512-2512]
+cfgBuild.jitMs        5.31 [4.63-7.63]       6.07 [5.36-8.18]
+coldMap.ms            170.58 [154.97-215.69] 298.55 [271.65-323.47]
+coldMap.jitMethods    1814 [1814-1814]       1814 [1814-1814]
+coldMap.jitIL         81210 [81210-81210]    111878 [111878-111878]
+coldMap.jitMs         147.05 [136.67-189.49] 264.45 [249.28-289.81]
+plan.planNodes        16193 [16193-16193]    18899 [18899-18899]
+plan.planTry          903 [903-903]          903 [903-903]
+plan.planFilters      0 [0-0]                902 [902-902]
+plan.planTextLen      517219 [517219-517219] 571339 [571339-571339]
+recompile.msPerRep    117.72 [92.3-118.92]   186.11 [175.35-217.71]
+recompile.jitMsPerRep 122.43 [91.31-126.58]  183.5 [173.55-216.56]
+recompile.jitILPerRep 69001 [68822-69110]    98869 [98663-99122]
+
+

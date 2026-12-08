@@ -1,0 +1,13 @@
+# run.ps1 -Mode compile -Runs 9 -Extra "150" -Variants "16.2.0:16.2.0:","16.3.0:16.3.0:","16.3.0-src:src:","16.3.0-nofilter:src:AM_NOFILTER=1","16.3.0-deferred:src:AM_DEFERRED=1" | .NET SDK 10.0.404 | Microsoft Windows 10.0.26200 | 16 logical CPUs | 2026-12-08
+# Each cell: median [min-max] over 9 fresh processes (for an even count, the lower of the two middle values)
+
+metric                           16.2.0                 16.3.0                 16.3.0-src             16.3.0-nofilter        16.3.0-deferred
+------                           ------                 ------                 ----------             ---------------        ---------------
+compile.Order.msPerRep           11.896 [10.963-20.529] 17.506 [13.509-35.184] 14.961 [14.473-31.929] 12.168 [10.938-16.023] 47.255 [42.215-65.6]
+compile.Order.jitMsPerRep        12.612 [11.298-23.533] 20.132 [14.946-38.066] 17.502 [16.285-35.643] 13.245 [10.966-18.37]  49.283 [43.868-67.655]
+compile.Order.jitILPerRep        4663 [4491-4756]       6617 [6566-6709]       6615 [6565-6701]       4654 [4571-4687]       6305 [6263-6399]
+compile.Order.jitMethodsPerRep   5.66 [3.06-6.19]       5.76 [5.09-6.31]       5.71 [5.07-6.21]       4.77 [3.45-5.65]       5.72 [5.14-6.29]
+compile.Derived.msPerRep         9.6 [8.317-10.939]     11.975 [10.846-14.146] 12.703 [11.151-23.167] 10.159 [9.594-16.668]  37.119 [30.697-45.507]
+compile.Derived.jitMsPerRep      9.142 [7.649-10.036]   10.894 [9.906-12.97]   11.427 [10.037-20.907] 9.579 [8.407-15.509]   35.663 [29.266-43.855]
+compile.Derived.jitILPerRep      3423 [3423-3599]       4919 [4919-4970]       4919 [4919-4969]       3493 [3423-3602]       4711 [4711-4711]
+compile.Derived.jitMethodsPerRep 1.03 [1.01-3.65]       1 [1-1.69]             1.01 [1-1.65]          2.25 [1.02-3.77]       1 [1-1.03]

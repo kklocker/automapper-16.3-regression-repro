@@ -1,0 +1,52 @@
+diff --git a/src/AutoMapper/Execution/ExpressionBuilder.cs b/src/AutoMapper/Execution/ExpressionBuilder.cs
+index cb9a3ba..0a875cb 100644
+--- a/src/AutoMapper/Execution/ExpressionBuilder.cs
++++ b/src/AutoMapper/Execution/ExpressionBuilder.cs
+@@ -15,9 +15,12 @@ public static class ExpressionBuilder
+     public static readonly ParameterExpression ExceptionParameter = Parameter(typeof(Exception), "ex");
+     // Rethrowing from a catch block starts a new dispatch on top of the stack, so when the stack is nearly
+     // exhausted, wrapping at every level overflows it. Let the guard's exception through unwrapped.
++    public static readonly bool NoFilter = System.Environment.GetEnvironmentVariable("AM_NOFILTER") == "1";
++    public static readonly bool NoStack = System.Environment.GetEnvironmentVariable("AM_NOSTACK") == "1";
++    public static readonly bool Deferred = System.Environment.GetEnvironmentVariable("AM_DEFERRED") == "1";
+     static readonly Expression WrapExceptionFilter = Not(TypeIs(ExceptionParameter, typeof(InsufficientExecutionStackException)));
+     // .NET Framework can't compile exception filters (DynamicMethod doesn't support them)
+-    static readonly bool SupportsExceptionFilters = CanCompileExceptionFilters();
++    static readonly bool SupportsExceptionFilters = !Deferred && CanCompileExceptionFilters();
+     static bool CanCompileExceptionFilters()
+     {
+         try
+@@ -35,7 +38,7 @@ public static Expression TryWrapException(Expression body, Func<Expression, Expr
+         if (SupportsExceptionFilters)
+         {
+             catches ??= [null];
+-            catches[0] = Catch(ExceptionParameter, Throw(newException(ExceptionParameter), body.Type), WrapExceptionFilter);
++            catches[0] = NoFilter ? Catch(ExceptionParameter, Throw(newException(ExceptionParameter), body.Type)) : Catch(ExceptionParameter, Throw(newException(ExceptionParameter), body.Type), WrapExceptionFilter);
+             return TryCatch(body, catches);
+         }
+         // Without filters, throw after the catch block returns, so each level throws from its own depth
+@@ -475,4 +478,4 @@ public class ConvertParameterReplaceVisitor : ParameterReplaceVisitor
+ {
+     public override Expression Replace(Expression target, Expression oldNode, Expression newNode) =>
+         base.Replace(target, oldNode, ToType(newNode, oldNode.Type));
+-}
+\ No newline at end of file
++}
+diff --git a/src/AutoMapper/Mapper.cs b/src/AutoMapper/Mapper.cs
+index e632dd0..c33ad05 100644
+--- a/src/AutoMapper/Mapper.cs
++++ b/src/AutoMapper/Mapper.cs
+@@ -193,10 +193,10 @@ private TDestination MapCore<TSource, TDestination>(
+         TSource source, TDestination destination, ResolutionContext context, Type sourceType = null, Type destinationType = null, MemberMap memberMap = null)
+     {
+         // Runtime map calls can recurse as deep as the source graph, so fail before the stack overflows
+-        System.Runtime.CompilerServices.RuntimeHelpers.EnsureSufficientExecutionStack();
++        if (!AutoMapper.Execution.ExpressionBuilder.NoStack) System.Runtime.CompilerServices.RuntimeHelpers.EnsureSufficientExecutionStack();
+         TypePair requestedTypes = new(typeof(TSource), typeof(TDestination));
+         TypePair runtimeTypes = new(source?.GetType() ?? sourceType ?? typeof(TSource), destination?.GetType() ?? destinationType ?? typeof(TDestination));
+         MapRequest mapRequest = new(requestedTypes, runtimeTypes, memberMap);
+         return _configuration.GetExecutionPlan<TSource, TDestination>(mapRequest)(source, destination, context);
+     }
+-}
+\ No newline at end of file
++}

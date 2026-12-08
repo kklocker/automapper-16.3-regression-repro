@@ -1,0 +1,1988 @@
+##### Order->OrderDto nodes=1339 try=58 catches=57 filters=57
+.Lambda #Lambda1<System.Func`4[AmRepro.Order,AmRepro.OrderDto,AutoMapper.ResolutionContext,AmRepro.OrderDto]>(
+    AmRepro.Order $source,
+    AmRepro.OrderDto $destination,
+    AutoMapper.ResolutionContext $context) {
+    .If ($source == .Default(System.Object)) {
+        .If ($destination == .Default(System.Object)) {
+            .Default(AmRepro.OrderDto)
+        } .Else {
+            $destination
+        }
+    } .Else {
+        .Block(AmRepro.OrderDto $typeMapDestination) {
+            .Block() {
+                $typeMapDestination = ($destination ?? .New AmRepro.OrderDto());
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.I1;
+                        $typeMapDestination.I1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(I1))
+                };
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.I2;
+                        $typeMapDestination.I2 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(I2))
+                };
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.I3;
+                        $typeMapDestination.I3 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(I3))
+                };
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.I4;
+                        $typeMapDestination.I4 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(I4))
+                };
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.I5;
+                        $typeMapDestination.I5 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(I5))
+                };
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.I6;
+                        $typeMapDestination.I6 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(I6))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.S1;
+                        $typeMapDestination.S1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(S1))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.S2;
+                        $typeMapDestination.S2 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(S2))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.S3;
+                        $typeMapDestination.S3 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(S3))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.S4;
+                        $typeMapDestination.S4 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(S4))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.S5;
+                        $typeMapDestination.S5 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(S5))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.S6;
+                        $typeMapDestination.S6 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(S6))
+                };
+                .Try {
+                    .Block(System.Decimal $resolvedValue) {
+                        $resolvedValue = $source.M1;
+                        $typeMapDestination.M1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(M1))
+                };
+                .Try {
+                    .Block(System.Decimal $resolvedValue) {
+                        $resolvedValue = $source.M2;
+                        $typeMapDestination.M2 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(M2))
+                };
+                .Try {
+                    .Block(System.Decimal $resolvedValue) {
+                        $resolvedValue = $source.M3;
+                        $typeMapDestination.M3 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(M3))
+                };
+                .Try {
+                    .Block(System.Decimal $resolvedValue) {
+                        $resolvedValue = $source.M4;
+                        $typeMapDestination.M4 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(M4))
+                };
+                .Try {
+                    .Block(System.DateTime $resolvedValue) {
+                        $resolvedValue = $source.D1;
+                        $typeMapDestination.D1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(D1))
+                };
+                .Try {
+                    .Block(System.DateTime $resolvedValue) {
+                        $resolvedValue = $source.D2;
+                        $typeMapDestination.D2 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(D2))
+                };
+                .Try {
+                    .Block(System.DateTime $resolvedValue) {
+                        $resolvedValue = $source.D3;
+                        $typeMapDestination.D3 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(D3))
+                };
+                .Try {
+                    .Block(
+                        AmRepro.Color $resolvedValue,
+                        AmRepro.ColorDto $mappedValue) {
+                        $resolvedValue = $source.C1;
+                        $mappedValue = .Block(AmRepro.ColorDto $destinationEnumValue) {
+                            .If (
+                                .Call System.Enum.TryParse(
+                                    .Call $resolvedValue.ToString(),
+                                    True,
+                                    $destinationEnumValue)
+                            ) {
+                                $destinationEnumValue
+                            } .Else {
+                                (AmRepro.ColorDto)$resolvedValue
+                            }
+                        };
+                        $typeMapDestination.C1 = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(C1))
+                };
+                .Try {
+                    .Block(
+                        AmRepro.Color $resolvedValue,
+                        AmRepro.ColorDto $mappedValue) {
+                        $resolvedValue = $source.C2;
+                        $mappedValue = .Block(AmRepro.ColorDto $destinationEnumValue) {
+                            .If (
+                                .Call System.Enum.TryParse(
+                                    .Call $resolvedValue.ToString(),
+                                    True,
+                                    $destinationEnumValue)
+                            ) {
+                                $destinationEnumValue
+                            } .Else {
+                                (AmRepro.ColorDto)$resolvedValue
+                            }
+                        };
+                        $typeMapDestination.C2 = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(C2))
+                };
+                .Try {
+                    .Block(
+                        AmRepro.Color $resolvedValue,
+                        AmRepro.ColorDto $mappedValue) {
+                        $resolvedValue = $source.C3;
+                        $mappedValue = .Block(AmRepro.ColorDto $destinationEnumValue) {
+                            .If (
+                                .Call System.Enum.TryParse(
+                                    .Call $resolvedValue.ToString(),
+                                    True,
+                                    $destinationEnumValue)
+                            ) {
+                                $destinationEnumValue
+                            } .Else {
+                                (AmRepro.ColorDto)$resolvedValue
+                            }
+                        };
+                        $typeMapDestination.C3 = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(C3))
+                };
+                .Try {
+                    .Block(
+                        System.Nullable`1[System.Int32] $resolvedValue,
+                        System.Int32 $mappedValue) {
+                        $resolvedValue = $source.N1;
+                        $mappedValue = .If (
+                            $resolvedValue.HasValue
+                        ) {
+                            $resolvedValue.Value
+                        } .Else {
+                            .Default(System.Int32)
+                        };
+                        $typeMapDestination.N1 = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(N1))
+                };
+                .Try {
+                    .Block(
+                        System.Nullable`1[System.Int32] $resolvedValue,
+                        System.Int32 $mappedValue) {
+                        $resolvedValue = $source.N2;
+                        $mappedValue = .If (
+                            $resolvedValue.HasValue
+                        ) {
+                            $resolvedValue.Value
+                        } .Else {
+                            .Default(System.Int32)
+                        };
+                        $typeMapDestination.N2 = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(N2))
+                };
+                .Try {
+                    .Block(
+                        System.Nullable`1[System.Int32] $resolvedValue,
+                        System.Int32 $mappedValue) {
+                        $resolvedValue = $source.N3;
+                        $mappedValue = .If (
+                            $resolvedValue.HasValue
+                        ) {
+                            $resolvedValue.Value
+                        } .Else {
+                            .Default(System.Int32)
+                        };
+                        $typeMapDestination.N3 = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(N3))
+                };
+                .Try {
+                    .Block(System.Guid $resolvedValue) {
+                        $resolvedValue = $source.G1;
+                        $typeMapDestination.G1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(G1))
+                };
+                .Try {
+                    .Block(System.Guid $resolvedValue) {
+                        $resolvedValue = $source.G2;
+                        $typeMapDestination.G2 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(G2))
+                };
+                .Try {
+                    .Block(System.Boolean $resolvedValue) {
+                        $resolvedValue = $source.B1;
+                        $typeMapDestination.B1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(B1))
+                };
+                .Try {
+                    .Block(System.Boolean $resolvedValue) {
+                        $resolvedValue = $source.B2;
+                        $typeMapDestination.B2 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(B2))
+                };
+                .Try {
+                    .Block(System.Boolean $resolvedValue) {
+                        $resolvedValue = $source.B3;
+                        $typeMapDestination.B3 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(B3))
+                };
+                .Try {
+                    .Block(
+                        AmRepro.Address $resolvedValue,
+                        AmRepro.AddressDto $mappedValue) {
+                        $resolvedValue = $source.Address;
+                        $mappedValue = .If ($resolvedValue == .Default(System.Object)) {
+                            .Default(AmRepro.AddressDto)
+                        } .Else {
+                            .Invoke (.Lambda #Lambda2<System.Func`4[AmRepro.Address,AmRepro.AddressDto,AutoMapper.ResolutionContext,AmRepro.AddressDto]>)(
+                                $resolvedValue,
+                                .If ($destination == .Default(System.Object)) {
+                                    .Default(AmRepro.AddressDto)
+                                } .Else {
+                                    $typeMapDestination.Address
+                                },
+                                $context)
+                        };
+                        $typeMapDestination.Address = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Address))
+                };
+                .Try {
+                    .Block(
+                        System.Collections.Generic.List`1[AmRepro.Child] $resolvedValue,
+                        System.Collections.Generic.List`1[AmRepro.ChildDto] $mappedValue) {
+                        $resolvedValue = $source.Children;
+                        $mappedValue = .If ($resolvedValue == .Default(System.Object)) {
+                            .New System.Collections.Generic.List`1[AmRepro.ChildDto]()
+                        } .Else {
+                            .Block(
+                                System.Collections.Generic.List`1[AmRepro.ChildDto] $collectionDestination,
+                                System.Collections.Generic.List`1[AmRepro.ChildDto] $passedDestination) {
+                                $passedDestination = .If ($destination == .Default(System.Object)) {
+                                    .Default(System.Collections.Generic.List`1[AmRepro.ChildDto])
+                                } .Else {
+                                    $typeMapDestination.Children
+                                };
+                                $collectionDestination = ($passedDestination ?? .New System.Collections.Generic.List`1[AmRepro.ChildDto]());
+                                .Call $collectionDestination.Clear();
+                                .Block(
+                                    System.Collections.Generic.List`1+Enumerator[AmRepro.Child] $enumerator,
+                                    AmRepro.Child $item) {
+                                    $enumerator = .Call $resolvedValue.GetEnumerator();
+                                    .Try {
+                                        .Loop  {
+                                            .If (
+                                                .Call $enumerator.MoveNext()
+                                            ) {
+                                                .Block() {
+                                                    $item = $enumerator.Current;
+                                                    .Call $collectionDestination.Add(.Invoke (.Lambda #Lambda3<System.Func`4[AmRepro.Child,AmRepro.ChildDto,AutoMapper.ResolutionContext,AmRepro.ChildDto]>)(
+                                                            $item,
+                                                            .Default(AmRepro.ChildDto),
+                                                            $context))
+                                                }
+                                            } .Else {
+                                                .Break LoopBreak { }
+                                            }
+                                        }
+                                        .LabelTarget LoopBreak:
+                                    } .Finally {
+                                        .Call $enumerator.Dispose()
+                                    }
+                                };
+                                $collectionDestination
+                            }
+                        };
+                        $typeMapDestination.Children = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Children))
+                };
+                $typeMapDestination
+            }
+        }
+    }
+}
+
+.Lambda #Lambda2<System.Func`4[AmRepro.Address,AmRepro.AddressDto,AutoMapper.ResolutionContext,AmRepro.AddressDto]>(
+    AmRepro.Address $source,
+    AmRepro.AddressDto $destination,
+    AutoMapper.ResolutionContext $context) {
+    .If ($source == .Default(System.Object)) {
+        .If ($destination == .Default(System.Object)) {
+            .Default(AmRepro.AddressDto)
+        } .Else {
+            $destination
+        }
+    } .Else {
+        .Block(AmRepro.AddressDto $typeMapDestination) {
+            .Block() {
+                $typeMapDestination = ($destination ?? .New AmRepro.AddressDto());
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.A1;
+                        $typeMapDestination.A1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(A1))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.A2;
+                        $typeMapDestination.A2 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(A2))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.A3;
+                        $typeMapDestination.A3 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(A3))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.A4;
+                        $typeMapDestination.A4 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(A4))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.A5;
+                        $typeMapDestination.A5 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(A5))
+                };
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.N1;
+                        $typeMapDestination.N1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(N1))
+                };
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.N2;
+                        $typeMapDestination.N2 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(N2))
+                };
+                .Try {
+                    .Block(
+                        System.Nullable`1[System.Int32] $resolvedValue,
+                        System.Int32 $mappedValue) {
+                        $resolvedValue = $source.N3;
+                        $mappedValue = .If (
+                            $resolvedValue.HasValue
+                        ) {
+                            $resolvedValue.Value
+                        } .Else {
+                            .Default(System.Int32)
+                        };
+                        $typeMapDestination.N3 = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(N3))
+                };
+                .Try {
+                    .Block(System.DateTime $resolvedValue) {
+                        $resolvedValue = $source.D1;
+                        $typeMapDestination.D1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(D1))
+                };
+                .Try {
+                    .Block(
+                        AmRepro.Color $resolvedValue,
+                        AmRepro.ColorDto $mappedValue) {
+                        $resolvedValue = $source.C1;
+                        $mappedValue = .Block(AmRepro.ColorDto $destinationEnumValue) {
+                            .If (
+                                .Call System.Enum.TryParse(
+                                    .Call $resolvedValue.ToString(),
+                                    True,
+                                    $destinationEnumValue)
+                            ) {
+                                $destinationEnumValue
+                            } .Else {
+                                (AmRepro.ColorDto)$resolvedValue
+                            }
+                        };
+                        $typeMapDestination.C1 = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(C1))
+                };
+                $typeMapDestination
+            }
+        }
+    }
+}
+
+.Lambda #Lambda3<System.Func`4[AmRepro.Child,AmRepro.ChildDto,AutoMapper.ResolutionContext,AmRepro.ChildDto]>(
+    AmRepro.Child $source,
+    AmRepro.ChildDto $destination,
+    AutoMapper.ResolutionContext $context) {
+    .If ($source == .Default(System.Object)) {
+        .If ($destination == .Default(System.Object)) {
+            .Default(AmRepro.ChildDto)
+        } .Else {
+            $destination
+        }
+    } .Else {
+        .Block(AmRepro.ChildDto $typeMapDestination) {
+            .Block() {
+                $typeMapDestination = ($destination ?? .New AmRepro.ChildDto());
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.I1;
+                        $typeMapDestination.I1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(I1))
+                };
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.I2;
+                        $typeMapDestination.I2 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(I2))
+                };
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.I3;
+                        $typeMapDestination.I3 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(I3))
+                };
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.I4;
+                        $typeMapDestination.I4 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(I4))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.S1;
+                        $typeMapDestination.S1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(S1))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.S2;
+                        $typeMapDestination.S2 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(S2))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.S3;
+                        $typeMapDestination.S3 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(S3))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.S4;
+                        $typeMapDestination.S4 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(S4))
+                };
+                .Try {
+                    .Block(System.Decimal $resolvedValue) {
+                        $resolvedValue = $source.M1;
+                        $typeMapDestination.M1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(M1))
+                };
+                .Try {
+                    .Block(System.Decimal $resolvedValue) {
+                        $resolvedValue = $source.M2;
+                        $typeMapDestination.M2 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(M2))
+                };
+                .Try {
+                    .Block(System.DateTime $resolvedValue) {
+                        $resolvedValue = $source.D1;
+                        $typeMapDestination.D1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(D1))
+                };
+                .Try {
+                    .Block(
+                        AmRepro.Color $resolvedValue,
+                        AmRepro.ColorDto $mappedValue) {
+                        $resolvedValue = $source.C1;
+                        $mappedValue = .Block(AmRepro.ColorDto $destinationEnumValue) {
+                            .If (
+                                .Call System.Enum.TryParse(
+                                    .Call $resolvedValue.ToString(),
+                                    True,
+                                    $destinationEnumValue)
+                            ) {
+                                $destinationEnumValue
+                            } .Else {
+                                (AmRepro.ColorDto)$resolvedValue
+                            }
+                        };
+                        $typeMapDestination.C1 = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(C1))
+                };
+                .Try {
+                    .Block(
+                        System.Nullable`1[System.Int32] $resolvedValue,
+                        System.Int32 $mappedValue) {
+                        $resolvedValue = $source.N1;
+                        $mappedValue = .If (
+                            $resolvedValue.HasValue
+                        ) {
+                            $resolvedValue.Value
+                        } .Else {
+                            .Default(System.Int32)
+                        };
+                        $typeMapDestination.N1 = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(N1))
+                };
+                .Try {
+                    .Block(System.Boolean $resolvedValue) {
+                        $resolvedValue = $source.B1;
+                        $typeMapDestination.B1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(B1))
+                };
+                .Try {
+                    .Block(System.Guid $resolvedValue) {
+                        $resolvedValue = $source.G1;
+                        $typeMapDestination.G1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(G1))
+                };
+                $typeMapDestination
+            }
+        }
+    }
+}
+##### DerivedEntity->DerivedDto nodes=1069 try=45 catches=44 filters=44
+.Lambda #Lambda1<System.Func`4[AmRepro.DerivedEntity,AmRepro.DerivedDto,AutoMapper.ResolutionContext,AmRepro.DerivedDto]>(
+    AmRepro.DerivedEntity $source,
+    AmRepro.DerivedDto $destination,
+    AutoMapper.ResolutionContext $context) {
+    .If ($source == .Default(System.Object)) {
+        .If ($destination == .Default(System.Object)) {
+            .Default(AmRepro.DerivedDto)
+        } .Else {
+            $destination
+        }
+    } .Else {
+        .Block(AmRepro.DerivedDto $typeMapDestination) {
+            .Block() {
+                $typeMapDestination = ($destination ?? .New AmRepro.DerivedDto());
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.X1;
+                        $typeMapDestination.X1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(X1))
+                };
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.X2;
+                        $typeMapDestination.X2 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(X2))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.X3;
+                        $typeMapDestination.X3 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(X3))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.X4;
+                        $typeMapDestination.X4 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(X4))
+                };
+                .Try {
+                    .Block(System.Decimal $resolvedValue) {
+                        $resolvedValue = $source.X5;
+                        $typeMapDestination.X5 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(X5))
+                };
+                .Try {
+                    .Block(System.DateTime $resolvedValue) {
+                        $resolvedValue = $source.X6;
+                        $typeMapDestination.X6 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(X6))
+                };
+                .Try {
+                    .Block(
+                        AmRepro.Color $resolvedValue,
+                        AmRepro.ColorDto $mappedValue) {
+                        $resolvedValue = $source.X7;
+                        $mappedValue = .Block(AmRepro.ColorDto $destinationEnumValue) {
+                            .If (
+                                .Call System.Enum.TryParse(
+                                    .Call $resolvedValue.ToString(),
+                                    True,
+                                    $destinationEnumValue)
+                            ) {
+                                $destinationEnumValue
+                            } .Else {
+                                (AmRepro.ColorDto)$resolvedValue
+                            }
+                        };
+                        $typeMapDestination.X7 = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(X7))
+                };
+                .Try {
+                    .Block(
+                        System.Nullable`1[System.Int32] $resolvedValue,
+                        System.Int32 $mappedValue) {
+                        $resolvedValue = $source.X8;
+                        $mappedValue = .If (
+                            $resolvedValue.HasValue
+                        ) {
+                            $resolvedValue.Value
+                        } .Else {
+                            .Default(System.Int32)
+                        };
+                        $typeMapDestination.X8 = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(X8))
+                };
+                .Try {
+                    .Block(System.Guid $resolvedValue) {
+                        $resolvedValue = $source.X9;
+                        $typeMapDestination.X9 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(X9))
+                };
+                .Try {
+                    .Block(
+                        System.Collections.Generic.List`1[AmRepro.Child] $resolvedValue,
+                        System.Collections.Generic.List`1[AmRepro.ChildDto] $mappedValue) {
+                        $resolvedValue = $source.Kids;
+                        $mappedValue = .If ($resolvedValue == .Default(System.Object)) {
+                            .New System.Collections.Generic.List`1[AmRepro.ChildDto]()
+                        } .Else {
+                            .Block(
+                                System.Collections.Generic.List`1[AmRepro.ChildDto] $collectionDestination,
+                                System.Collections.Generic.List`1[AmRepro.ChildDto] $passedDestination) {
+                                $passedDestination = .If ($destination == .Default(System.Object)) {
+                                    .Default(System.Collections.Generic.List`1[AmRepro.ChildDto])
+                                } .Else {
+                                    $typeMapDestination.Kids
+                                };
+                                $collectionDestination = ($passedDestination ?? .New System.Collections.Generic.List`1[AmRepro.ChildDto]());
+                                .Call $collectionDestination.Clear();
+                                .Block(
+                                    System.Collections.Generic.List`1+Enumerator[AmRepro.Child] $enumerator,
+                                    AmRepro.Child $item) {
+                                    $enumerator = .Call $resolvedValue.GetEnumerator();
+                                    .Try {
+                                        .Loop  {
+                                            .If (
+                                                .Call $enumerator.MoveNext()
+                                            ) {
+                                                .Block() {
+                                                    $item = $enumerator.Current;
+                                                    .Call $collectionDestination.Add(.Invoke (.Lambda #Lambda2<System.Func`4[AmRepro.Child,AmRepro.ChildDto,AutoMapper.ResolutionContext,AmRepro.ChildDto]>)(
+                                                            $item,
+                                                            .Default(AmRepro.ChildDto),
+                                                            $context))
+                                                }
+                                            } .Else {
+                                                .Break LoopBreak { }
+                                            }
+                                        }
+                                        .LabelTarget LoopBreak:
+                                    } .Finally {
+                                        .Call $enumerator.Dispose()
+                                    }
+                                };
+                                $collectionDestination
+                            }
+                        };
+                        $typeMapDestination.Kids = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Kids))
+                };
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.Id;
+                        $typeMapDestination.Id = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Id))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.Name;
+                        $typeMapDestination.Name = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Name))
+                };
+                .Try {
+                    .Block(System.Decimal $resolvedValue) {
+                        $resolvedValue = $source.Amount;
+                        $typeMapDestination.Amount = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Amount))
+                };
+                .Try {
+                    .Block(System.DateTime $resolvedValue) {
+                        $resolvedValue = $source.Created;
+                        $typeMapDestination.Created = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Created))
+                };
+                .Try {
+                    .Block(
+                        AmRepro.Color $resolvedValue,
+                        AmRepro.ColorDto $mappedValue) {
+                        $resolvedValue = $source.Color;
+                        $mappedValue = .Block(AmRepro.ColorDto $destinationEnumValue) {
+                            .If (
+                                .Call System.Enum.TryParse(
+                                    .Call $resolvedValue.ToString(),
+                                    True,
+                                    $destinationEnumValue)
+                            ) {
+                                $destinationEnumValue
+                            } .Else {
+                                (AmRepro.ColorDto)$resolvedValue
+                            }
+                        };
+                        $typeMapDestination.Color = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Color))
+                };
+                .Try {
+                    .Block(
+                        System.Nullable`1[System.Int32] $resolvedValue,
+                        System.Int32 $mappedValue) {
+                        $resolvedValue = $source.Parent;
+                        $mappedValue = .If (
+                            $resolvedValue.HasValue
+                        ) {
+                            $resolvedValue.Value
+                        } .Else {
+                            .Default(System.Int32)
+                        };
+                        $typeMapDestination.Parent = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Parent))
+                };
+                .Try {
+                    .Block(System.Boolean $resolvedValue) {
+                        $resolvedValue = $source.Active;
+                        $typeMapDestination.Active = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Active))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.Code;
+                        $typeMapDestination.Code = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Code))
+                };
+                .Try {
+                    .Block(
+                        AmRepro.Address $resolvedValue,
+                        AmRepro.AddressDto $mappedValue) {
+                        $resolvedValue = $source.Address;
+                        $mappedValue = .If ($resolvedValue == .Default(System.Object)) {
+                            .Default(AmRepro.AddressDto)
+                        } .Else {
+                            .Invoke (.Lambda #Lambda3<System.Func`4[AmRepro.Address,AmRepro.AddressDto,AutoMapper.ResolutionContext,AmRepro.AddressDto]>)(
+                                $resolvedValue,
+                                .If ($destination == .Default(System.Object)) {
+                                    .Default(AmRepro.AddressDto)
+                                } .Else {
+                                    $typeMapDestination.Address
+                                },
+                                $context)
+                        };
+                        $typeMapDestination.Address = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Address))
+                };
+                $typeMapDestination
+            }
+        }
+    }
+}
+
+.Lambda #Lambda2<System.Func`4[AmRepro.Child,AmRepro.ChildDto,AutoMapper.ResolutionContext,AmRepro.ChildDto]>(
+    AmRepro.Child $source,
+    AmRepro.ChildDto $destination,
+    AutoMapper.ResolutionContext $context) {
+    .If ($source == .Default(System.Object)) {
+        .If ($destination == .Default(System.Object)) {
+            .Default(AmRepro.ChildDto)
+        } .Else {
+            $destination
+        }
+    } .Else {
+        .Block(AmRepro.ChildDto $typeMapDestination) {
+            .Block() {
+                $typeMapDestination = ($destination ?? .New AmRepro.ChildDto());
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.I1;
+                        $typeMapDestination.I1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(I1))
+                };
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.I2;
+                        $typeMapDestination.I2 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(I2))
+                };
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.I3;
+                        $typeMapDestination.I3 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(I3))
+                };
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.I4;
+                        $typeMapDestination.I4 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(I4))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.S1;
+                        $typeMapDestination.S1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(S1))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.S2;
+                        $typeMapDestination.S2 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(S2))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.S3;
+                        $typeMapDestination.S3 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(S3))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.S4;
+                        $typeMapDestination.S4 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(S4))
+                };
+                .Try {
+                    .Block(System.Decimal $resolvedValue) {
+                        $resolvedValue = $source.M1;
+                        $typeMapDestination.M1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(M1))
+                };
+                .Try {
+                    .Block(System.Decimal $resolvedValue) {
+                        $resolvedValue = $source.M2;
+                        $typeMapDestination.M2 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(M2))
+                };
+                .Try {
+                    .Block(System.DateTime $resolvedValue) {
+                        $resolvedValue = $source.D1;
+                        $typeMapDestination.D1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(D1))
+                };
+                .Try {
+                    .Block(
+                        AmRepro.Color $resolvedValue,
+                        AmRepro.ColorDto $mappedValue) {
+                        $resolvedValue = $source.C1;
+                        $mappedValue = .Block(AmRepro.ColorDto $destinationEnumValue) {
+                            .If (
+                                .Call System.Enum.TryParse(
+                                    .Call $resolvedValue.ToString(),
+                                    True,
+                                    $destinationEnumValue)
+                            ) {
+                                $destinationEnumValue
+                            } .Else {
+                                (AmRepro.ColorDto)$resolvedValue
+                            }
+                        };
+                        $typeMapDestination.C1 = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(C1))
+                };
+                .Try {
+                    .Block(
+                        System.Nullable`1[System.Int32] $resolvedValue,
+                        System.Int32 $mappedValue) {
+                        $resolvedValue = $source.N1;
+                        $mappedValue = .If (
+                            $resolvedValue.HasValue
+                        ) {
+                            $resolvedValue.Value
+                        } .Else {
+                            .Default(System.Int32)
+                        };
+                        $typeMapDestination.N1 = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(N1))
+                };
+                .Try {
+                    .Block(System.Boolean $resolvedValue) {
+                        $resolvedValue = $source.B1;
+                        $typeMapDestination.B1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(B1))
+                };
+                .Try {
+                    .Block(System.Guid $resolvedValue) {
+                        $resolvedValue = $source.G1;
+                        $typeMapDestination.G1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(G1))
+                };
+                $typeMapDestination
+            }
+        }
+    }
+}
+
+.Lambda #Lambda3<System.Func`4[AmRepro.Address,AmRepro.AddressDto,AutoMapper.ResolutionContext,AmRepro.AddressDto]>(
+    AmRepro.Address $source,
+    AmRepro.AddressDto $destination,
+    AutoMapper.ResolutionContext $context) {
+    .If ($source == .Default(System.Object)) {
+        .If ($destination == .Default(System.Object)) {
+            .Default(AmRepro.AddressDto)
+        } .Else {
+            $destination
+        }
+    } .Else {
+        .Block(AmRepro.AddressDto $typeMapDestination) {
+            .Block() {
+                $typeMapDestination = ($destination ?? .New AmRepro.AddressDto());
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.A1;
+                        $typeMapDestination.A1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(A1))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.A2;
+                        $typeMapDestination.A2 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(A2))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.A3;
+                        $typeMapDestination.A3 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(A3))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.A4;
+                        $typeMapDestination.A4 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(A4))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.A5;
+                        $typeMapDestination.A5 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(A5))
+                };
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.N1;
+                        $typeMapDestination.N1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(N1))
+                };
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.N2;
+                        $typeMapDestination.N2 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(N2))
+                };
+                .Try {
+                    .Block(
+                        System.Nullable`1[System.Int32] $resolvedValue,
+                        System.Int32 $mappedValue) {
+                        $resolvedValue = $source.N3;
+                        $mappedValue = .If (
+                            $resolvedValue.HasValue
+                        ) {
+                            $resolvedValue.Value
+                        } .Else {
+                            .Default(System.Int32)
+                        };
+                        $typeMapDestination.N3 = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(N3))
+                };
+                .Try {
+                    .Block(System.DateTime $resolvedValue) {
+                        $resolvedValue = $source.D1;
+                        $typeMapDestination.D1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(D1))
+                };
+                .Try {
+                    .Block(
+                        AmRepro.Color $resolvedValue,
+                        AmRepro.ColorDto $mappedValue) {
+                        $resolvedValue = $source.C1;
+                        $mappedValue = .Block(AmRepro.ColorDto $destinationEnumValue) {
+                            .If (
+                                .Call System.Enum.TryParse(
+                                    .Call $resolvedValue.ToString(),
+                                    True,
+                                    $destinationEnumValue)
+                            ) {
+                                $destinationEnumValue
+                            } .Else {
+                                (AmRepro.ColorDto)$resolvedValue
+                            }
+                        };
+                        $typeMapDestination.C1 = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(C1))
+                };
+                $typeMapDestination
+            }
+        }
+    }
+}
+##### Derived2Entity->Derived2Dto nodes=896 try=38 catches=38 filters=38
+.Lambda #Lambda1<System.Func`4[AmRepro.Derived2Entity,AmRepro.Derived2Dto,AutoMapper.ResolutionContext,AmRepro.Derived2Dto]>(
+    AmRepro.Derived2Entity $source,
+    AmRepro.Derived2Dto $destination,
+    AutoMapper.ResolutionContext $context) {
+    .If ($source == .Default(System.Object)) {
+        .If ($destination == .Default(System.Object)) {
+            .Default(AmRepro.Derived2Dto)
+        } .Else {
+            $destination
+        }
+    } .Else {
+        .Block(AmRepro.Derived2Dto $typeMapDestination) {
+            .Block() {
+                $typeMapDestination = ($destination ?? .New AmRepro.Derived2Dto());
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.Y1;
+                        $typeMapDestination.Y1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Y1))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.Y2;
+                        $typeMapDestination.Y2 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Y2))
+                };
+                .Try {
+                    .Block(System.Decimal $resolvedValue) {
+                        $resolvedValue = $source.Y3;
+                        $typeMapDestination.Y3 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Y3))
+                };
+                .Try {
+                    .Block(
+                        AmRepro.Child $resolvedValue,
+                        AmRepro.ChildDto $mappedValue) {
+                        $resolvedValue = $source.Kid;
+                        $mappedValue = .If ($resolvedValue == .Default(System.Object)) {
+                            .Default(AmRepro.ChildDto)
+                        } .Else {
+                            .Invoke (.Lambda #Lambda2<System.Func`4[AmRepro.Child,AmRepro.ChildDto,AutoMapper.ResolutionContext,AmRepro.ChildDto]>)(
+                                $resolvedValue,
+                                .If ($destination == .Default(System.Object)) {
+                                    .Default(AmRepro.ChildDto)
+                                } .Else {
+                                    $typeMapDestination.Kid
+                                },
+                                $context)
+                        };
+                        $typeMapDestination.Kid = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Kid))
+                };
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.Id;
+                        $typeMapDestination.Id = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Id))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.Name;
+                        $typeMapDestination.Name = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Name))
+                };
+                .Try {
+                    .Block(System.Decimal $resolvedValue) {
+                        $resolvedValue = $source.Amount;
+                        $typeMapDestination.Amount = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Amount))
+                };
+                .Try {
+                    .Block(System.DateTime $resolvedValue) {
+                        $resolvedValue = $source.Created;
+                        $typeMapDestination.Created = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Created))
+                };
+                .Try {
+                    .Block(
+                        AmRepro.Color $resolvedValue,
+                        AmRepro.ColorDto $mappedValue) {
+                        $resolvedValue = $source.Color;
+                        $mappedValue = .Block(AmRepro.ColorDto $destinationEnumValue) {
+                            .If (
+                                .Call System.Enum.TryParse(
+                                    .Call $resolvedValue.ToString(),
+                                    True,
+                                    $destinationEnumValue)
+                            ) {
+                                $destinationEnumValue
+                            } .Else {
+                                (AmRepro.ColorDto)$resolvedValue
+                            }
+                        };
+                        $typeMapDestination.Color = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Color))
+                };
+                .Try {
+                    .Block(
+                        System.Nullable`1[System.Int32] $resolvedValue,
+                        System.Int32 $mappedValue) {
+                        $resolvedValue = $source.Parent;
+                        $mappedValue = .If (
+                            $resolvedValue.HasValue
+                        ) {
+                            $resolvedValue.Value
+                        } .Else {
+                            .Default(System.Int32)
+                        };
+                        $typeMapDestination.Parent = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Parent))
+                };
+                .Try {
+                    .Block(System.Boolean $resolvedValue) {
+                        $resolvedValue = $source.Active;
+                        $typeMapDestination.Active = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Active))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.Code;
+                        $typeMapDestination.Code = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Code))
+                };
+                .Try {
+                    .Block(
+                        AmRepro.Address $resolvedValue,
+                        AmRepro.AddressDto $mappedValue) {
+                        $resolvedValue = $source.Address;
+                        $mappedValue = .If ($resolvedValue == .Default(System.Object)) {
+                            .Default(AmRepro.AddressDto)
+                        } .Else {
+                            .Invoke (.Lambda #Lambda3<System.Func`4[AmRepro.Address,AmRepro.AddressDto,AutoMapper.ResolutionContext,AmRepro.AddressDto]>)(
+                                $resolvedValue,
+                                .If ($destination == .Default(System.Object)) {
+                                    .Default(AmRepro.AddressDto)
+                                } .Else {
+                                    $typeMapDestination.Address
+                                },
+                                $context)
+                        };
+                        $typeMapDestination.Address = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(Address))
+                };
+                $typeMapDestination
+            }
+        }
+    }
+}
+
+.Lambda #Lambda2<System.Func`4[AmRepro.Child,AmRepro.ChildDto,AutoMapper.ResolutionContext,AmRepro.ChildDto]>(
+    AmRepro.Child $source,
+    AmRepro.ChildDto $destination,
+    AutoMapper.ResolutionContext $context) {
+    .If ($source == .Default(System.Object)) {
+        .If ($destination == .Default(System.Object)) {
+            .Default(AmRepro.ChildDto)
+        } .Else {
+            $destination
+        }
+    } .Else {
+        .Block(AmRepro.ChildDto $typeMapDestination) {
+            .Block() {
+                $typeMapDestination = ($destination ?? .New AmRepro.ChildDto());
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.I1;
+                        $typeMapDestination.I1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(I1))
+                };
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.I2;
+                        $typeMapDestination.I2 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(I2))
+                };
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.I3;
+                        $typeMapDestination.I3 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(I3))
+                };
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.I4;
+                        $typeMapDestination.I4 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(I4))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.S1;
+                        $typeMapDestination.S1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(S1))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.S2;
+                        $typeMapDestination.S2 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(S2))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.S3;
+                        $typeMapDestination.S3 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(S3))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.S4;
+                        $typeMapDestination.S4 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(S4))
+                };
+                .Try {
+                    .Block(System.Decimal $resolvedValue) {
+                        $resolvedValue = $source.M1;
+                        $typeMapDestination.M1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(M1))
+                };
+                .Try {
+                    .Block(System.Decimal $resolvedValue) {
+                        $resolvedValue = $source.M2;
+                        $typeMapDestination.M2 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(M2))
+                };
+                .Try {
+                    .Block(System.DateTime $resolvedValue) {
+                        $resolvedValue = $source.D1;
+                        $typeMapDestination.D1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(D1))
+                };
+                .Try {
+                    .Block(
+                        AmRepro.Color $resolvedValue,
+                        AmRepro.ColorDto $mappedValue) {
+                        $resolvedValue = $source.C1;
+                        $mappedValue = .Block(AmRepro.ColorDto $destinationEnumValue) {
+                            .If (
+                                .Call System.Enum.TryParse(
+                                    .Call $resolvedValue.ToString(),
+                                    True,
+                                    $destinationEnumValue)
+                            ) {
+                                $destinationEnumValue
+                            } .Else {
+                                (AmRepro.ColorDto)$resolvedValue
+                            }
+                        };
+                        $typeMapDestination.C1 = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(C1))
+                };
+                .Try {
+                    .Block(
+                        System.Nullable`1[System.Int32] $resolvedValue,
+                        System.Int32 $mappedValue) {
+                        $resolvedValue = $source.N1;
+                        $mappedValue = .If (
+                            $resolvedValue.HasValue
+                        ) {
+                            $resolvedValue.Value
+                        } .Else {
+                            .Default(System.Int32)
+                        };
+                        $typeMapDestination.N1 = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(N1))
+                };
+                .Try {
+                    .Block(System.Boolean $resolvedValue) {
+                        $resolvedValue = $source.B1;
+                        $typeMapDestination.B1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(B1))
+                };
+                .Try {
+                    .Block(System.Guid $resolvedValue) {
+                        $resolvedValue = $source.G1;
+                        $typeMapDestination.G1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(G1))
+                };
+                $typeMapDestination
+            }
+        }
+    }
+}
+
+.Lambda #Lambda3<System.Func`4[AmRepro.Address,AmRepro.AddressDto,AutoMapper.ResolutionContext,AmRepro.AddressDto]>(
+    AmRepro.Address $source,
+    AmRepro.AddressDto $destination,
+    AutoMapper.ResolutionContext $context) {
+    .If ($source == .Default(System.Object)) {
+        .If ($destination == .Default(System.Object)) {
+            .Default(AmRepro.AddressDto)
+        } .Else {
+            $destination
+        }
+    } .Else {
+        .Block(AmRepro.AddressDto $typeMapDestination) {
+            .Block() {
+                $typeMapDestination = ($destination ?? .New AmRepro.AddressDto());
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.A1;
+                        $typeMapDestination.A1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(A1))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.A2;
+                        $typeMapDestination.A2 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(A2))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.A3;
+                        $typeMapDestination.A3 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(A3))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.A4;
+                        $typeMapDestination.A4 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(A4))
+                };
+                .Try {
+                    .Block(System.String $resolvedValue) {
+                        $resolvedValue = $source.A5;
+                        $typeMapDestination.A5 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(A5))
+                };
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.N1;
+                        $typeMapDestination.N1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(N1))
+                };
+                .Try {
+                    .Block(System.Int32 $resolvedValue) {
+                        $resolvedValue = $source.N2;
+                        $typeMapDestination.N2 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(N2))
+                };
+                .Try {
+                    .Block(
+                        System.Nullable`1[System.Int32] $resolvedValue,
+                        System.Int32 $mappedValue) {
+                        $resolvedValue = $source.N3;
+                        $mappedValue = .If (
+                            $resolvedValue.HasValue
+                        ) {
+                            $resolvedValue.Value
+                        } .Else {
+                            .Default(System.Int32)
+                        };
+                        $typeMapDestination.N3 = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(N3))
+                };
+                .Try {
+                    .Block(System.DateTime $resolvedValue) {
+                        $resolvedValue = $source.D1;
+                        $typeMapDestination.D1 = $resolvedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(D1))
+                };
+                .Try {
+                    .Block(
+                        AmRepro.Color $resolvedValue,
+                        AmRepro.ColorDto $mappedValue) {
+                        $resolvedValue = $source.C1;
+                        $mappedValue = .Block(AmRepro.ColorDto $destinationEnumValue) {
+                            .If (
+                                .Call System.Enum.TryParse(
+                                    .Call $resolvedValue.ToString(),
+                                    True,
+                                    $destinationEnumValue)
+                            ) {
+                                $destinationEnumValue
+                            } .Else {
+                                (AmRepro.ColorDto)$resolvedValue
+                            }
+                        };
+                        $typeMapDestination.C1 = $mappedValue
+                    }
+                } .Catch (System.Exception $ex) .If (!($ex .Is System.InsufficientExecutionStackException)) {
+                    .Throw .Call AutoMapper.Execution.TypeMapPlanBuilder.MemberMappingError(
+                        $ex,
+                        .Constant<AutoMapper.PropertyMap>(C1))
+                };
+                $typeMapDestination
+            }
+        }
+    }
+}

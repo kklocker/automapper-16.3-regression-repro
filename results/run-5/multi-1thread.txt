@@ -1,0 +1,11 @@
+# run.ps1 -Mode multi -Runs 5 -Extra "128 1" -Variants "16.2.0:16.2.0:","16.3.0:16.3.0:","16.3.0-src:src:","16.3.0-nofilter:src:AM_NOFILTER=1","16.3.0-deferred:src:AM_DEFERRED=1" | .NET SDK 10.0.404 | Microsoft Windows 10.0.26200 | 16 logical CPUs | 2026-12-08
+# Each cell: median [min-max] over 5 fresh processes (for an even count, the lower of the two middle values)
+
+metric                    16.2.0              16.3.0              16.3.0-src           16.3.0-nofilter     16.3.0-deferred
+------                    ------              ------              ----------           ---------------     ---------------
+multi.iterations          128 [128-128]       128 [128-128]       128 [128-128]        128 [128-128]       128 [128-128]
+multi.threads             1 [1-1]             1 [1-1]             1 [1-1]              1 [1-1]             1 [1-1]
+multi.wallMsPerConfig     47.3 [37.55-63.62]  51.88 [41.59-60.34] 56.44 [34.95-130.05] 42.66 [29.07-72.98] 134.57 [110.19-177.17]
+multi.cpuMsPerConfig      37.96 [36.01-40.77] 44.56 [44.07-46.63] 43.95 [34.67-56.27]  38.33 [33.69-42.11] 108.52 [100.83-120.61]
+multi.jitMsPerConfig      35.13 [33.77-50.95] 45.52 [40.69-46.74] 42.73 [31.54-97.42]  35.87 [28.2-54.02]  117.54 [103.1-156.11]
+multi.jitMethodsPerConfig 17.4 [17.3-17.5]    17.6 [17.6-17.8]    17.6 [17.6-17.6]     17.5 [17.4-17.5]    17.8 [17.7-17.9]
